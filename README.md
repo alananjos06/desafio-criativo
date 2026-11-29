@@ -1,4 +1,4 @@
-# FinFreela — Educador Financeiro Inteligente
+# FinFreela 
 ![CI](https://github.com/alananjos06/educador-financeiro-inteligente/actions/workflows/ci.yml/badge.svg)
 
 Aplicação web voltada para freelancers e pequenos empreendedores com renda variável, ajudando a organizar entradas, saídas e reserva financeira.
@@ -25,8 +25,6 @@ Este projeto passou por três fases de arquitetura:
 
 ### Por que essa evolução?
 Comecei com SQLite, migrei para Firebase para ter autenticação pronta, e voltei para Express + PostgreSQL porque queria entender autenticação e banco relacional por dentro.
-
-Por fim, voltei pra uma API própria em **Express + PostgreSQL** pra ganhar experiência real com autenticação (JWT + bcrypt), modelagem relacional de dados e queries SQL — habilidades que o Firebase abstraía por completo e que são centrais pra atuar como full stack developer.
 
 Isso significa: cadastro/login com hash de senha (bcrypt), tokens JWT com expiração, rotas protegidas por middleware de autenticação, e transações vinculadas a cada usuário (com verificação de propriedade em todas as operações).
 
