@@ -15,7 +15,7 @@ Aplicação web voltada para freelancers e pequenos empreendedores com renda var
 ---
 
 ## Arquitetura do projeto
-Este projeto passou por três fases de arquitetura, documentadas aqui de propósito para mostrar o processo de aprendizado:
+Este projeto passou por três fases de arquitetura:
 
 | Versão | Stack |
 | ------ | ----- | 
@@ -24,7 +24,7 @@ Este projeto passou por três fases de arquitetura, documentadas aqui de propós
 | **Fase 1** | React (front-end) + **Node/Express + SQLite** (protótipo inicial, sem autenticação) |
 
 ### Por que essa evolução?
-Comecei com SQLite pra validar a lógica de negócio (cálculo de pró-labore, distribuição de valores) sem me preocupar com infraestrutura. Depois migrei pro Firebase (Firestore + Authentication) pra ter autenticação pronta e testar o front-end mais rápido, sem gerenciar back-end.
+Comecei com SQLite, migrei para Firebase para ter autenticação pronta, e voltei para Express + PostgreSQL porque queria entender autenticação e banco relacional por dentro.
 
 Por fim, voltei pra uma API própria em **Express + PostgreSQL** pra ganhar experiência real com autenticação (JWT + bcrypt), modelagem relacional de dados e queries SQL — habilidades que o Firebase abstraía por completo e que são centrais pra atuar como full stack developer.
 
