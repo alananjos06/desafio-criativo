@@ -1,5 +1,5 @@
 # FinFreela 
-![CI](https://github.com/alananjos06/educador-financeiro-inteligente/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/alananjos06/FinFreela/actions/workflows/ci.yml/badge.svg)
 
 Aplicação web voltada para freelancers e pequenos empreendedores com renda variável, ajudando a organizar entradas, saídas e reserva financeira.
 
@@ -68,8 +68,8 @@ npm test
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/alananjos06/educador-financeiro-inteligente.git
-cd educador-financeiro-inteligente
+git clone https://github.com/alananjos06/FinFreela.git
+cd FinFreela
 ```
 
 ### 2. Back-end
